@@ -441,7 +441,10 @@ if uploaded:
             frame_index += 1
             if (frame_index - 1) % frame_skip != 0:
                 continue
-
+            if frame_index % 200 == 0:
+                import gc
+                gc.collect()
+                
             if edge_mode_choice.startswith("Manual"):
                 edge_tracker.set_manual_line(
                     int(width * manual_x_top_pct / 100), edge_ty,

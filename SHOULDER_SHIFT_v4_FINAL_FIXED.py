@@ -312,9 +312,11 @@ with st.sidebar:
 if uploaded:
     suffix = os.path.splitext(uploaded.name)[1] or ".mp4"
     with tempfile.NamedTemporaryFile(delete=False, suffix=suffix) as f:
-        f.write(uploaded.getbuffer())
+        import shutil
+        uploaded.seek(0)
+        shutil.copyfileobj(uploaded, f)
         video_path = f.name
-
+        
     cap = cv2.VideoCapture(video_path)
     ok, first_frame = cap.read()
     if not ok:

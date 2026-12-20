@@ -324,7 +324,7 @@ with st.sidebar:
                         url = video_url.strip()
                         m = re.search(r"/d/([a-zA-Z0-9_-]+)", url) or re.search(r"id=([a-zA-Z0-9_-]+)", url)
                         if "google.com" in url and m:
-                            url = f"https://google.com{m.group(1)}"
+                            url = f"https://google.com{m.group(1)}&export=download&confirm=t"
                         with urllib.request.urlopen(url) as resp:
                             shutil.copyfileobj(resp, f)
                     video_path = f.name

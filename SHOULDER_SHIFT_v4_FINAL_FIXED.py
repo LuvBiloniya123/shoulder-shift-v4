@@ -329,7 +329,6 @@ with st.sidebar:
                     shutil.copyfileobj(resp, f)
             video_path = f.name
 
-        
     cap = cv2.VideoCapture(video_path)
     ok, first_frame = cap.read()
     if not ok:

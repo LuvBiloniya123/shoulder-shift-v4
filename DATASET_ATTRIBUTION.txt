@@ -1,0 +1,13 @@
+## Dataset and video attribution
+
+**Dataset:** SIDDI — STRC@IIITS Driving Dataset for India  
+**Institution/group:** Smart Transportation Research Group / Smart Transportation Research Centre, IIIT Sri City  
+**Video used:** `v1.mp4` (as identified by the project team)  
+**Test segment:** 02:09–02:25 of the source video; the test clip used for the reported run contains 434 frames.  
+**Dataset information:** https://iiits.ac.in/research/research-groups/smart-transportation-group/  
+**Dataset download location published by IIIT Sri City:** https://drive.google.com/drive/folders/1roseEnOTW7dPQ_dtyIUZb5bVYuCyiRKW?usp=sharing
+
+The IIIT Sri City Smart Transportation Group describes SIDDI as an India-specific driving dataset collected across small towns and outskirts in South India, and states that the dataset is made available for further investigation and testing. The institute page does not, in the material reviewed here, specify a named licence for this particular video. Accordingly, this project records the dataset source and the stated academic/non-commercial evaluation purpose, but does not assert a particular licence or redistribution permission. Confirm the applicable terms with the dataset provider before redistributing the source video or derived footage.
+
+**Project use note:** The 434-frame segment was used for academic, non-commercial research-prototype evaluation for the road-safety hackathon. The reported test produced 0 candidate events; it is a no-event run, not positive-event validation.
+

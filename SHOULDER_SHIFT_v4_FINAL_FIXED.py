@@ -755,7 +755,7 @@ with st.sidebar:
     
     
     else:
-    st.info("Upload a video to begin. SHOULDER-SHIFT v4 tracks curved road-edge markings with confidence expiry and logs candidate re-entry trajectories.")
+        st.info("Upload a video to begin. SHOULDER-SHIFT v4 tracks curved road-edge markings with confidence expiry and logs candidate re-entry trajectories.")
 
 
 

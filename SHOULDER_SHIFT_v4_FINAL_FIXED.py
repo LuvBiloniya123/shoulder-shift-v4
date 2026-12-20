@@ -312,12 +312,12 @@ with st.sidebar:
     st.caption("Per-analysis quadratic edge state + contiguous trajectory validation.")
 
     if uploaded:
-    suffix = os.path.splitext(uploaded.name)[1]
-    with tempfile.NamedTemporaryFile(delete=False, suffix=suffix) as f:
-        import shutil
-        uploaded.seek(0)
-        shutil.copyfileobj(uploaded, f)
-        video_path = f.name
+        suffix = os.path.splitext(uploaded.name)[1]
+        with tempfile.NamedTemporaryFile(delete=False, suffix=suffix) as f:
+            import shutil
+            uploaded.seek(0)
+            shutil.copyfileobj(uploaded, f)
+            video_path = f.name
 
     
         cap = cv2.VideoCapture(video_path)

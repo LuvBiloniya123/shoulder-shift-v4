@@ -752,7 +752,9 @@ with st.sidebar:
         os.unlink(video_path)
     except OSError:
         pass
-else:
+    
+    
+    else:
     st.info("Upload a video to begin. SHOULDER-SHIFT v4 tracks curved road-edge markings with confidence expiry and logs candidate re-entry trajectories.")
 
 

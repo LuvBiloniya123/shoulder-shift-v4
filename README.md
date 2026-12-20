@@ -85,7 +85,8 @@ Research prototype only. Candidate outputs must be checked against original foot
 - **SHOULDER_SHIFT_PITCH_DECK_FINAL.pdf:** <https://docs.google.com/presentation/d/1C5qQ9ZYQdtMxLfj1pnySql7JNavv6iO1/edit?usp=sharing&ouid=100557429312693044100&rtpof=true&sd=true>
 - **SHOULDER_SHIFT_IDEA_BRIEF_FINAL_DRAFT.pdf:** <https://drive.google.com/file/d/1JnQ02GgFZjyH8kzvsUW0G9kYsO2thGeC/view?usp=sharing>
 
-- **Live Audit System Portal :** <https://github.com/LuvBiloniya123/shoulder-shift-v4.git>
+- **GitHub Repository:** <https://github.com/LuvBiloniya123/shoulder-shift-v4.git>
+- **Live Audit System Portal (Open Directly):** <https://shoulder-shift-v4-akk5cbnhltebtqv3gwzsdw.streamlit.app>
 
 
 ## Team

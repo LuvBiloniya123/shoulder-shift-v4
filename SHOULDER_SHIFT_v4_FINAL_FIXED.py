@@ -286,6 +286,8 @@ class RoadEdgeTracker:
 
 
 uploaded = st.file_uploader("Upload a road video (MP4, AVI, MOV)", type=["mp4", "avi", "mov", "mkv"])
+video_url = st.text_input("Or paste direct MP4 / Google Drive link (for large 0.5–2 GB files without RAM crash)")
+
 
 with st.sidebar:
     st.header("Analysis settings")
@@ -309,13 +311,24 @@ with st.sidebar:
     allow_uncertain_logging = st.checkbox("Allow low-confidence held-edge candidates (Needs review)", value=False)
     st.caption("Per-analysis quadratic edge state + contiguous trajectory validation.")
 
-if uploaded:
-    suffix = os.path.splitext(uploaded.name)[1] or ".mp4"
-    with tempfile.NamedTemporaryFile(delete=False, suffix=suffix) as f:
-        import shutil
-        uploaded.seek(0)
-        shutil.copyfileobj(uploaded, f)
-        video_path = f.name
+    if uploaded or video_url.strip():
+        import shutil, urllib.request, re
+        suffix = os.path.splitext(uploaded.name)[1] if uploaded else ".mp4"
+        if not suffix:
+            suffix = ".mp4"
+        with tempfile.NamedTemporaryFile(delete=False, suffix=suffix) as f:
+            if uploaded:
+                uploaded.seek(0)
+                shutil.copyfileobj(uploaded, f)
+            else:
+                url = video_url.strip()
+                m = re.search(r"/d/([a-zA-Z0-9_-]+)", url) or re.search(r"id=([a-zA-Z0-9_-]+)", url)
+                if "google.com" in url and m:
+                    url = f"https://google.com{m.group(1)}"
+                with urllib.request.urlopen(url) as resp:
+                    shutil.copyfileobj(resp, f)
+            video_path = f.name
+
         
     cap = cv2.VideoCapture(video_path)
     ok, first_frame = cap.read()

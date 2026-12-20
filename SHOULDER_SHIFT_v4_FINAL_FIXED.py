@@ -286,7 +286,7 @@ class RoadEdgeTracker:
 
 
 uploaded = st.file_uploader("Upload a road video (MP4, AVI, MOV)", type=["mp4", "avi", "mov", "mkv"])
-video_url = st.text_input("Or paste direct MP4 / Google Drive link (for large 0.5–2 GB files without RAM crash)")
+
 
 
 with st.sidebar:
